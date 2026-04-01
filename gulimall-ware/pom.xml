@@ -24,6 +24,13 @@
     </properties>
 
     <dependencies>
+
+
+        <dependency>
+            <groupId>com.wang</groupId>
+            <artifactId>gulimall-common</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
         <!-- Spring Web -->
         <dependency>
             <groupId>org.springframework.boot</groupId>

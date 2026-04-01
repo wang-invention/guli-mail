@@ -2,7 +2,7 @@ spring:
   datasource:
     username: root
     password: 'mysql_pYDshf'
-    url: jdbc:mysql://129.211.0.210:3306/gulimall-pms?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+    url: jdbc:mysql://129.211.0.210:3306/gulimall_pms?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false
     driver-class-name: com.mysql.cj.jdbc.Driver
 mybatis-plus:
   mapper-locations: classpath:mapper/**/*.xml
@@ -10,3 +10,5 @@ mybatis-plus:
       db-config:
           id-type: auto
 
+server:
+  port: 10000

@@ -10,9 +10,9 @@ package com.wang.common.utils;
 
 
 
-import com.wang.common.validator.group.AliyunGroup;
-import com.wang.common.validator.group.QcloudGroup;
-import com.wang.common.validator.group.QiniuGroup;
+import com.wang.common.group.AliyunGroup;
+import com.wang.common.group.QcloudGroup;
+import com.wang.common.group.QiniuGroup;
 
 import java.util.Optional;
 import java.util.stream.Stream;
