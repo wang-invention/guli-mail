@@ -6,13 +6,12 @@
 
     <groupId>com.wang</groupId>
     <artifactId>gulimall-product</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0-SNAPOT</version>
 
-    <!-- Spring Boot 父依赖（2.7.18 支持 JDK8） -->
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>2.7.18</version>
+        <version>2.1.8.RELEASE</version>
         <relativePath/>
     </parent>
 
@@ -23,25 +22,22 @@
     </properties>
 
     <dependencies>
-
         <dependency>
             <groupId>com.wang</groupId>
             <artifactId>gulimall-common</artifactId>
             <version>1.0-SNAPSHOT</version>
         </dependency>
-        <!-- Spring Web -->
+
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
-        <!-- OpenFeign 服务调用 -->
         <dependency>
             <groupId>org.springframework.cloud</groupId>
             <artifactId>spring-cloud-starter-openfeign</artifactId>
         </dependency>
 
-        <!-- 测试 -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
@@ -49,17 +45,16 @@
         </dependency>
     </dependencies>
 
-    <!-- Spring Cloud 版本（适配 Spring Boot 2.7.x） -->
+    <!-- 正确版本：Spring Boot 2.1.x 必须用 Greenwich -->
     <dependencyManagement>
         <dependencies>
             <dependency>
                 <groupId>org.springframework.cloud</groupId>
                 <artifactId>spring-cloud-dependencies</artifactId>
-                <version>2021.0.9</version>
+                <version>Greenwich.RELEASE</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
         </dependencies>
     </dependencyManagement>
-
 </project>
