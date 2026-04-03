@@ -6,6 +6,7 @@ import java.util.Map;
 
 import com.wang.coupon.CouponApplication;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.cloud.context.config.annotation.RefreshScope;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -25,6 +26,7 @@ import com.wang.common.utils.R;
  * @email sunlightcs@gmail.com
  * @date 2026-04-01 19:29:26
  */
+@RefreshScope
 @RestController
 @RequestMapping("coupon/coupon")
 public class CouponController {
