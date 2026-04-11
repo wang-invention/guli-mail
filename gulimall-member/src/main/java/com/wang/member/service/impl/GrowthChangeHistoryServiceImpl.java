@@ -22,7 +22,6 @@ public class GrowthChangeHistoryServiceImpl extends ServiceImpl<GrowthChangeHist
                 new Query<GrowthChangeHistoryEntity>().getPage(params),
                 new QueryWrapper<GrowthChangeHistoryEntity>()
         );
-
         return new PageUtils(page);
     }
 

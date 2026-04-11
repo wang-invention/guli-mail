@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: renren-fast
+
+  cloud:
+    nacos:
+      # 服务发现
+      discovery:
+        server-addr: 129.211.0.210:8848
+      # 配置中心
+      config:
+        server-addr: 129.211.0.210:8848
+        file-extension: yaml

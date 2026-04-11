@@ -11,6 +11,16 @@ server:
     context-path: /renren-fast
 
 spring:
+  application:
+    name: renren-fast
+
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 129.211.0.210:8848
+      config:
+        server-addr: 129.211.0.210:8848
+        file-extension: yaml
   # 环境 dev|test|prod
   profiles:
     active: dev
